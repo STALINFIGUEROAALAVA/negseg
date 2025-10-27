@@ -1,25 +1,22 @@
-import { useSignal } from "@preact/signals";
-import Counter from "../islands/Counter.tsx";
+import { PageProps } from "$fresh/server.ts";
 
-export default function Home() {
-  const count = useSignal(3);
+export default function Dashboard(_: PageProps) {
   return (
-    <div class="px-4 py-8 mx-auto bg-[#86efac]">
-      <div class="max-w-screen-md mx-auto flex flex-col items-center justify-center">
-        <img
-          class="my-6"
-          src="/logo.svg"
-          width="128"
-          height="128"
-          alt="the Fresh logo: a sliced lemon dripping with juice"
-        />
-        <h1 class="text-4xl font-bold">Negocio Seguro</h1>
-        <p class="my-4">
-          Su asistente Comercial
-          {/*<code class="mx-2">./routes/index.tsx</code> file, and refresh.*/}
-        </p>
-        {/*<Counter count={count} />*/}
-      </div>
-    </div>
+    <>  
+      <head>
+        <title>Dashboard - Gimnasio</title>
+      </head>
+      <body style={{ fontFamily: "system-ui, sans-serif", padding: "20px" }}>
+        <header>
+          <h1>Panel de administración</h1>
+          <nav>
+            <a href="/members">Miembros</a> | <a href="/memberships">Membresías</a> | <a href="/classes">Clases</a> | <a href="/attendance">Asistencias</a> | <a href="/login">Salir</a>
+          </nav>
+        </header>
+        <section style={{ marginTop: "20px" }}>
+          <p>Bienvenido al sistema de administración del gimnasio. Desde aquí podrás gestionar miembros, membresías, clases y más.</p>
+        </section>
+      </body>
+    </>
   );
 }

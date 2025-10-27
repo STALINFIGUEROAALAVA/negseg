@@ -1,0 +1,8 @@
+{  
+  "imports": {  
+    "$fresh/": "https://deno.land/x/fresh@1.2.0/",  
+    "$std/": "https://deno.land/std@0.196.0/",  
+    "postgres": "https://deno.land/x/postgres@v0.17.0/mod.ts",  
+    "bcrypt": "https://deno.land/x/bcrypt@0.4.1/mod.ts"  
+  }  
+}
